@@ -1,4 +1,4 @@
-# ***TaSp*** <img src="https://github.com/urbanware-org/tasp/raw/master/tasp.png" alt="TaSp logo" width="48px" align="right" height="48px">
+# ***TaSp*** <img src="https://raw.githubusercontent.com/urbanware-org/tasp/main/tasp.png" alt="TaSp logo" width="48px" align="right" height="48px">
 
 **Table of contents**
 *   [Indentation methods](#indentation-methods)
@@ -85,7 +85,7 @@ The replace component replaces tabs with spaces (or vice versa) for a consistent
 
 ## End of life
 
-<img src="https://github.com/urbanware-org/hello_world/raw/master/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" width="96px" align="left" height="96px">On April 2018 the project has officially been **discontinued**.
+<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" width="96px" align="left" height="96px">On April 2018 the project has officially been **discontinued**.
 
 Initially developed for fixing the indentation of terribly messed up configs of a common monitoring software at work, *TaSp* has lost its importance after that software has been replaced by a different and more decent solution.
 
