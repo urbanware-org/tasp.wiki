@@ -85,7 +85,7 @@ The replace component replaces tabs with spaces (or vice versa) for a consistent
 
 ## End of life
 
-<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" width="96px" align="left" height="96px">On April 2018 the project has officially been **discontinued**.
+<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" width="96px" align="left" height="96px">On April 2018 the project was officially **discontinued**.
 
 Initially developed for fixing the indentation of terribly messed up configs of a common monitoring software at work, *TaSp* has lost its importance after that software has been replaced by a different and more decent solution.
 
