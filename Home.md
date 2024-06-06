@@ -4,7 +4,7 @@
 *   [Indentation methods](#indentation-methods)
 *   [Consistent indentation](#consistent-indentation)
 *   [Components](#components)
-*   [End of life](#end-of-life)
+*   [End-of-life](#end-of-life)
 
 ----
 
@@ -83,7 +83,7 @@ The replace component replaces tabs with spaces (or vice versa) for a consistent
 
 [Top](#)
 
-## End of life
+## End-of-life
 
 <img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" width="96px" align="left" height="96px">On April 2018 the project was officially **discontinued**.
 
