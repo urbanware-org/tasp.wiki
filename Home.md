@@ -79,7 +79,7 @@ The indent component consistently indents messed up files. Details can be found 
 
 ### *TaSp Replace*
 
-The replace component replaces tabs with spaces (or vice versa) for a consistent indentation method inside files. For details see [above](#consistent-indentation).
+The replace component replaces tabs with spaces (or vice versa) for a consistent indentation method inside files. Details can also be found [above](#consistent-indentation).
 
 [Top](#)
 
@@ -89,7 +89,7 @@ The replace component replaces tabs with spaces (or vice versa) for a consistent
 
 Initially developed for fixing the indentation of terribly messed up configs of a common monitoring software at work, *TaSp* has lost its importance after that software has been replaced by a different and more decent solution.
 
-After that, there was no more reason to continue with the development.
+Hence, there was no more reason to continue with the development.
 
 Feel free to fork!
 
